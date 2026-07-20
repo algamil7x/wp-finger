@@ -12,7 +12,6 @@
 - 🔍 Smart endpoint probing (`wp-json`, `xmlrpc`, `wp-login`, `readme`)
 - 📦 Lightweight HTTP requests with connection reuse
 - 📈 Version extraction when available
-- 🚫 Low false positives with confidence-based detection
 - 📊 Real-time progress and statistics
 - 🔁 Automatic URL deduplication
 
